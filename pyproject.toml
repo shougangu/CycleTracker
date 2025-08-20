@@ -1,0 +1,19 @@
+[project]
+name = "Cycle"
+version = "0.1.0"
+description = "Clash Royale card detection and cycle tracking using machine learning"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "tensorflow",
+    "keras",
+    "pillow",
+    "opencv-python",
+    "imutils",
+    "mss",
+    "scipy>=1.15.3",
+    "scikit-image",
+    "pytesseract>=0.3.13",
+]
+
